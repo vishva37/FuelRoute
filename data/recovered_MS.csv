@@ -1,0 +1,3 @@
+station_id,station_name,address,city,state,rack_id,retail_price,batch_id,latitude,longitude,match_score,coordinate_source,osm_id,osm_type,matched_name
+66822,WILD BILL'S,I-78,Sherman                                 ,MS,435,2.919,283,34.3574839,-88.8416645,100.0,OSM,2346004070,node,Wild Bill's
+72261,SHELL,US-45 & CR-520,Shannon,MS,742,3.199,1822,34.1522462,-88.7041825,100.0,OSM,14246494494,node,Shell
